@@ -1,0 +1,126 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8fafc;
+  color: #1e3a8a;
+  margin: 0;
+  padding: 0;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1e3a8a;
+  color: #fff;
+  padding: 1rem 2rem;
+}
+.navbar .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+.nav-links a:hover, .highlighted {
+  color: #d4af37;
+}
+
+/* Dropdown */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: white;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  border-radius: 5px;
+}
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+.dropdown-content a {
+  display: block;
+  padding: 10px;
+  color: #1e3a8a;
+  text-decoration: none;
+}
+.dropdown-content a:hover {
+  background-color: #f3f4f6;
+}
+
+/* Section */
+.proposal-section {
+  background: white;
+  padding: 2rem;
+  margin: 2rem auto;
+  max-width: 800px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.proposal-section h1 {
+  color: #1e3a8a;
+  text-align: center;
+}
+.proposal-form label {
+  font-weight: 600;
+  margin-top: 1rem;
+  display: block;
+}
+.proposal-form input,
+.proposal-form select,
+.proposal-form textarea {
+  width: 100%;
+  padding: 0.8rem;
+  margin-top: 0.3rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+}
+.proposal-form input:focus,
+.proposal-form select:focus,
+.proposal-form textarea:focus {
+  border-color: #d4af37;
+}
+.btn-primary, .btn-secondary, .btn-gold {
+  display: block;
+  width: 100%;
+  margin-top: 1.5rem;
+  padding: 0.9rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.btn-primary { background: #1e3a8a; color: white; }
+.btn-primary:hover { background: #153e75; }
+.btn-secondary { background: white; color: #1e3a8a; border: 2px solid #1e3a8a; }
+.btn-secondary:hover { background: #e0e7ff; }
+.btn-gold { background: #d4af37; color: white; }
+.btn-gold:disabled { background: #ddd; cursor: not-allowed; }
+.cost-display {
+  text-align: center;
+  font-weight: bold;
+  color: #d4af37;
+  margin-top: 1rem;
+}
+.selected-writer {
+  text-align: center;
+  margin-top: 1rem;
+  color: #1e3a8a;
+  font-weight: 600;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #1e3a8a;
+  color: white;
+  margin-top: 3rem;
+}

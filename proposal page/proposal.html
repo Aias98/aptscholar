@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AptScholar | Proposal Writing Service</title>
+  <link rel="stylesheet" href="proposal.css"/>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+
+<div id="navbar-placeholder"></div>
+<script>
+  fetch('/components/navbar.html')
+    .then(res => res.text())
+    .then(html => { document.getElementById('navbar-placeholder').innerHTML = html; });
+</script>
+
+<section class="proposal-section">
+  <h1>Proposal Writing Service</h1>
+  <p>Get a customized and professional proposal written by top academic writers.</p>
+
+  <form class="proposal-form" id="proposalForm" action="https://formsubmit.co/oluwatobiodusolu9@gmail.com" method="POST">
+
+    <!-- FormSubmit hidden inputs -->
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_template" value="box">
+    <input type="hidden" name="_next" value="success.html">
+
+    <h2>Proposal Details</h2>
+
+    <label>Full Name</label>
+    <input type="text" name="Full Name" id="fullName" required />
+
+    <label>Email Address</label>
+    <input type="email" name="Email" id="email" required />
+
+    <label>Proposal Title</label>
+    <input type="text" name="Proposal Title" id="title" required />
+
+    <label>Proposal Type</label>
+    <select name="Proposal Type" id="proposalType" required>
+      <option value="">Select Type</option>
+      <option value="academic">Academic Proposal</option>
+      <option value="business">Business Proposal</option>
+      <option value="grant">Grant Proposal</option>
+      <option value="project">Project Proposal</option>
+    </select>
+
+    <label>Introduction / Background</label>
+    <textarea name="Background" id="background" required></textarea>
+
+    <label>Problem Statement</label>
+    <textarea name="Problem Statement" id="problem" required></textarea>
+
+    <label>Objectives</label>
+    <textarea name="Objectives" id="objectives" required></textarea>
+
+    <label>Methodology</label>
+    <textarea name="Methodology" id="methodology" required></textarea>
+
+    <label>Expected Outcomes</label>
+    <textarea name="Expected Outcomes" id="outcomes" required></textarea>
+
+    <label>Number of Pages</label>
+    <input type="number" name="Pages" id="pages" min="1" required />
+
+    <label>Complexity Level</label>
+    <select name="Complexity Level" id="complexity" required>
+      <option value="basic">Basic</option>
+      <option value="intermediate">Intermediate</option>
+      <option value="advanced">Advanced</option>
+    </select>
+
+    <label>Delivery Time</label>
+    <select name="Delivery Time" id="deliveryTime" required>
+      <option value="">Select</option>
+      <option value="7">7 Days</option>
+      <option value="5">5 Days</option>
+      <option value="3">3 Days</option>
+      <option value="1">1 Day (Urgent)</option>
+    </select>
+
+    <button type="button" id="calculateBtn" class="btn-primary">Calculate Cost</button>
+    <div id="costDisplay" class="cost-display"></div>
+
+    <h3>Writer Selection</h3>
+    <div class="writer-options">
+      <button type="button" id="suggestWriter" class="btn-secondary">Suggest Writer</button>
+      <button type="button" id="availableWriters" class="btn-secondary">Available Writers</button>
+    </div>
+
+    <div id="selectedWriterDisplay" class="selected-writer"></div>
+    <input type="hidden" name="Selected Writer" id="selectedWriterInput">
+
+    <button type="submit" id="proceedPayment" class="btn-gold" disabled>Submit Proposal</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2025 AptScholar. All rights reserved.</p>
+</footer>
+
+<script src="/proposal.js"></script>
+<!--
+<script>
+Swal.fire({
+  icon: "success",
+  title: "Proposal Submitted!",
+  text: "We have received your proposal and will get back to you shortly.",
+  confirmButtonText: "OK",
+  confirmButtonColor: "#15c35f"
+}).then(() => {
+  window.location.href = "";
+});
+</script>-->
+</body>
+</html>
